@@ -1,2 +1,6 @@
 Walmart_Airflow_DBT_Project/
-Data Project Architecture Pipeline-.png
+Images/Data Project Architecture Pipeline-.png
+.neon
+node_modules/
+.env.local
+.env

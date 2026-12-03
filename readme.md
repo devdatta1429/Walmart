@@ -1,3 +1,3 @@
 ## Walmart
 
-![Data Project Architecture Pipeline](<Data Project Architecture Pipeline.png>)
+![Data Project Architecture Pipeline](Images/Data%20Project%20Architecture%20Pipeline.png)
