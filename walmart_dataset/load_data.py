@@ -2,7 +2,8 @@ import psycopg2
 import os
 
 # Database connection string
-conn_string = "your_connection_string_here"
+conn_string = "postgresql://neondb_owner:npg_QIqX1h2DPBGV@ep-red-voice-bep7w9hw.c-9.us-east-2.aws.neon.tech/walmart_db?sslmode=require"
+
 
 # CSV files mapping to tables
 csv_files = {
@@ -14,7 +15,7 @@ csv_files = {
     "order_items.csv": "raw.order_items",
 }
 
-data_dir = "data"
+data_dir = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data")
 
 try:
     # Connect to the database
@@ -27,7 +28,8 @@ try:
         
         if os.path.exists(csv_path):
             print(f"Loading {csv_file} into {table_name}...")
-            
+            cursor.execute(f"TRUNCATE TABLE {table_name};")
+
             with open(csv_path, 'r') as f:
                 cursor.copy_expert(f"COPY {table_name} FROM STDIN WITH (FORMAT CSV, HEADER TRUE)", f)
             
