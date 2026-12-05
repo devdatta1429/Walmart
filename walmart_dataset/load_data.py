@@ -1,8 +1,13 @@
 import psycopg2
 import os
 
-# Database connection string
-conn_string = "postgresql://neondb_owner:npg_QIqX1h2DPBGV@ep-red-voice-bep7w9hw.c-9.us-east-2.aws.neon.tech/walmart_db?sslmode=require"
+# Approach 1 (1-line, run with: uv run --env-file .env.local python walmart_dataset/load_data.py)
+conn_string = os.environ["DATABASE_URL_UNPOOLED"].replace("/neondb?", "/walmart_db?")
+
+# Approach 2 (3-line, requires: pip install python-dotenv)
+# from dotenv import load_dotenv
+# load_dotenv(os.path.join(os.path.dirname(os.path.dirname(__file__)), ".env.local"))
+# conn_string = os.getenv("DATABASE_URL_UNPOOLED").replace("/neondb?", "/walmart_db?")
 
 
 # CSV files mapping to tables
