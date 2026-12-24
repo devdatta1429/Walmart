@@ -4,5 +4,9 @@ Images/Data Project Architecture Pipeline-.png
 node_modules/
 .env.local
 .env
+.venv/
+logs/
+.user.yml
 Walmart.git
 DBT/.venv
+DBT/walmart_project/profiles.yml
