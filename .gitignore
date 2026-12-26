@@ -6,7 +6,7 @@ node_modules/
 .env
 .venv/
 logs/
-.user.yml
+# .user.yml
 Walmart.git
 DBT/.venv
-DBT/walmart_project/profiles.yml
+# DBT/walmart_project/profiles.yml
