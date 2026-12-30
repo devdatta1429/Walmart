@@ -35,3 +35,11 @@ models:
     silver_technical:
       +materialized: table
       +schema: silver_technical
+    silver_obt:
+      +materialized: table
+      +schema: silver_obt
+    gold:
+      +materialized: table
+      +schema: gold
+      ephemeral:
+        +materialized: ephemeral

@@ -9,4 +9,4 @@ logs/
 # .user.yml
 Walmart.git
 DBT/.venv
-# DBT/walmart_project/profiles.yml
+DBT/walmart_project/profiles.yml

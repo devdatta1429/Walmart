@@ -11,7 +11,7 @@ SELECT
 
 FROM {{ source('walmart_databricks', 'products') }}
 
-WHERE is_active = 'Y'
+
 
 {% if is_incremental() %}
 
