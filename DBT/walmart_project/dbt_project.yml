@@ -38,8 +38,12 @@ models:
     silver_obt:
       +materialized: table
       +schema: silver_obt
-    gold:
+    Gold:
       +materialized: table
       +schema: gold
+      fact:
+        +materialized: table
+        +schema: gold
       ephemeral:
-        +materialized: ephemeral
+        +materialized: view
+        +schema: gold

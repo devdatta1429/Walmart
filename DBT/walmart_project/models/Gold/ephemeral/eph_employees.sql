@@ -6,11 +6,11 @@ select    -- customer columns from OBT
     employee_email,
     salary,
     job_title,
-    store_id
+    store_id,
     employee_created_timestamp,
     employee_updated_timestamp,
     employee_is_active,
     employee_processed_at,
-    current_timestamp() as employe_gold_processed_at
+    current_timestamp() as employee_gold_processed_at
 from 
     {{ref('obt_business')}}

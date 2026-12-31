@@ -15,7 +15,7 @@ FROM {{ source('walmart_databricks', 'orders') }}
 
 {% if is_incremental() %}
 
-    AND updated_timestamp > (
+    where updated_timestamp > (
         SELECT COALESCE(
             MAX(updated_timestamp),
             CAST('1900-01-01' AS TIMESTAMP)

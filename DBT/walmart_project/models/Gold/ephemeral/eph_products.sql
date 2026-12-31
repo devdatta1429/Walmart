@@ -1,17 +1,14 @@
 select    -- customer columns from OBT
     distinct
-    customer_id,
-    customer_first_name,
-    customer_last_name,
-    customer_email,
-    customer_phone,
-    customer_city,
-    customer_province,
-    customer_country,
-    customer_created_timestamp,
-    customer_updated_timestamp,
-    customer_is_active,
-    customer_processed_at,
-    current_timestamp() as customer_gold_processed_at
+    product_id,
+    product_name,
+    category,
+    brand,
+    price,
+    product_created_timestamp,
+    product_updated_timestamp,
+    product_is_active,
+    product_processed_at,
+    current_timestamp() as product_gold_processed_at
 from 
     {{ref('obt_business')}}
