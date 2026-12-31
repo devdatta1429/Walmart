@@ -1,5 +1,4 @@
 select 
-    distinct
     order_id,
     order_item_id,
     order_status,    

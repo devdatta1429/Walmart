@@ -1,5 +1,6 @@
 {
     "dbt.dbtIntegration": "core",
     "dbt.perspectiveTheme": "Monokai",
-    "dbt.queryLimit": 100
+    "dbt.queryLimit": 100,
+    "python-envs.defaultEnvManager": "ms-python.python:system"
 }
