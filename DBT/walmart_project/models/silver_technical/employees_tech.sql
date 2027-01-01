@@ -12,14 +12,14 @@ SELECT
 FROM {{ source('walmart_databricks', 'employees') }}
 
 
-{% if is_incremental() %}
-
     where updated_timestamp > (
         SELECT COALESCE(
-            MAX(updated_timestamp),
-            CAST('1900-01-01' AS TIMESTAMP)
-        )
-        FROM {{ this }}
+        SELECT
+            COALESCE(
+                MAX(updated_timestamp),
+                CAST('1900-01-01' AS TIMESTAMP)
+            )ROM {{ this }}
     )
 
 {% endif %}
+

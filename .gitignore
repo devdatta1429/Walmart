@@ -17,3 +17,5 @@ dbt_internal_packages/
 __pycache__/
 *.pyc
 *.log
+linkedin/
+credentials/
