@@ -10,7 +10,7 @@ An end-to-end retail data engineering project that ingests Walmart operational d
 ![Walmart Architecture Overview](Images/walmart_architecture_simple.jpg)
 
 ### Detailed Technical Blueprint
-![Walmart Detailed Architecture](Images/walmart_architecture_4k.png)
+![Walmart Detailed Architecture](Images/walmart_architecture_in_depth.png)
 
 ---
 
